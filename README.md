@@ -9,4 +9,12 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/jeeva2007027/PYTHON/tree/master/0061-rotate-list) |
+## Array
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/jeeva2007027/PYTHON/tree/master/0039-combination-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/jeeva2007027/PYTHON/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
