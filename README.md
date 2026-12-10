@@ -37,4 +37,17 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/jeeva2007027/PYTHON/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/jeeva2007027/PYTHON/tree/master/0067-add-binary) |
+## Math
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/jeeva2007027/PYTHON/tree/master/0067-add-binary) |
+## String
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/jeeva2007027/PYTHON/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/jeeva2007027/PYTHON/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
