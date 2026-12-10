@@ -9,10 +9,12 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/jeeva2007027/PYTHON/tree/master/0061-rotate-list) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/jeeva2007027/PYTHON/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Array
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/jeeva2007027/PYTHON/tree/master/0039-combination-sum) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/jeeva2007027/PYTHON/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Backtracking
 |  |
 | ------- |
