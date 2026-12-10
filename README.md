@@ -19,8 +19,13 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/jeeva2007027/PYTHON/tree/master/0039-combination-sum) |
+| [0052-n-queens-ii](https://github.com/jeeva2007027/PYTHON/tree/master/0052-n-queens-ii) |
 ## Database
 |  |
 | ------- |
 | [1407-top-travellers](https://github.com/jeeva2007027/PYTHON/tree/master/1407-top-travellers) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/jeeva2007027/PYTHON/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
