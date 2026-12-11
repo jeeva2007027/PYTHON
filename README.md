@@ -45,6 +45,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/jeeva2007027/PYTHON/tree/master/0067-add-binary) |
+| [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
 ## String
 |  |
 | ------- |
@@ -82,6 +83,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jeeva2007027/PYTHON/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -90,4 +92,13 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jeeva2007027/PYTHON/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
