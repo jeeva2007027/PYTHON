@@ -6,6 +6,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/jeeva2007027/PYTHON/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/jeeva2007027/PYTHON/tree/master/0061-rotate-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/jeeva2007027/PYTHON/tree/master/0083-remove-duplicates-from-sorted-list) |
 ## Two Pointers
 |  |
 | ------- |
