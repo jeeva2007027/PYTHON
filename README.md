@@ -84,15 +84,18 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jeeva2007027/PYTHON/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/jeeva2007027/PYTHON/tree/master/0100-same-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jeeva2007027/PYTHON/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/jeeva2007027/PYTHON/tree/master/0100-same-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/jeeva2007027/PYTHON/tree/master/0094-binary-tree-inorder-traversal) |
 | [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/jeeva2007027/PYTHON/tree/master/0100-same-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -101,4 +104,8 @@
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/jeeva2007027/PYTHON/tree/master/0096-unique-binary-search-trees) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jeeva2007027/PYTHON/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
